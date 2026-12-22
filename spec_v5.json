@@ -1,0 +1,513 @@
+{
+ "title": "Consulta a productores · Hecho en Panamá",
+ "bienvenida": "El Ministerio de Comercio e Industrias quiere conocer a quienes producen en Panamá: qué valoran, qué buscan y qué esperarían del programa Hecho en Panamá. Toma unos 10 minutos.\n\nEsta consulta no es una inscripción ni compromete apoyos: sus respuestas ayudan a decidir qué debe ofrecer el programa.",
+ "datos": [
+  "Esta consulta la realiza el Ministerio de Comercio e Industrias, a través del programa Hecho en Panamá, con apoyo técnico de CliO Consulting en una cooperación técnica del Banco Interamericano de Desarrollo.",
+  "Sus respuestas sirven para diseñar la estrategia del programa. Se analizan en conjunto y nunca se publica qué respondió un negocio.",
+  "Participar es voluntario y no afecta trámites ni solicitudes ante el Ministerio.",
+  "Si nos autoriza a contactarle, sus datos de contacto se separan de sus respuestas antes del análisis, solo se usan para informarle sobre Hecho en Panamá y se eliminan al terminar el trabajo.",
+  "Puede pedir acceso, corrección o eliminación de sus datos, u oponerse a su uso, escribiendo a farjona@cliodinamica.com, que atiende por encargo del Ministerio. Ley 81 de 2019 de protección de datos personales."
+ ],
+ "apoyo": [
+  "Kalizol Caballero",
+  "Víctor Agüero",
+  "Yahanys",
+  "Equipo CliO",
+  "Otra persona"
+ ],
+ "lugares": [
+  "Feria de Boquete (Chiriquí)",
+  "Feria de Ocú (Herrera)",
+  "Festival del Almojábano (David, Chiriquí)",
+  "Feria de La Chorrera (Panamá Oeste)",
+  "Feria de la Naranja (Churuquita Arriba, Coclé)"
+ ],
+ "ciiu_fuente": "Clasificación Industrial Internacional Uniforme de todas las actividades económicas, CIIU Rev. 4, que el INEC usa en Panamá.",
+ "ciiu": [
+  {
+   "sec": "A",
+   "nombre": "Agricultura, ganadería, silvicultura y pesca (cultivos, crianza de animales, pesca)",
+   "oficial": "Agricultura, ganadería, silvicultura y pesca",
+   "div": [
+    {
+     "cod": "01",
+     "nombre": "Cultivos y crianza de animales",
+     "oficial": "Agricultura, ganadería, caza y actividades de servicios conexas",
+     "prod": [
+      "Piña",
+      "Plátano, guineo y banano",
+      "Caña de azúcar",
+      "Café (cereza, pergamino u oro)",
+      "Naranja y otros cítricos",
+      "Otras frutas",
+      "Hortalizas y tubérculos",
+      "Arroz, maíz, frijol y otros granos",
+      "Cacao",
+      "Ganado y leche",
+      "Aves y huevos",
+      "Plantas y flores"
+     ]
+    },
+    {
+     "cod": "02",
+     "nombre": "Madera y productos del bosque",
+     "oficial": "Silvicultura y extracción de madera",
+     "prod": [
+      "Madera",
+      "Productos del bosque distintos de la madera"
+     ]
+    },
+    {
+     "cod": "03",
+     "nombre": "Pesca y acuicultura",
+     "oficial": "Pesca y acuicultura",
+     "prod": [
+      "Pescados",
+      "Mariscos",
+      "Camarón, tilapia u otra acuicultura"
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "C",
+   "nombre": "Industrias manufactureras (alimentos, bebidas, artesanía, ropa, muebles y otros productos elaborados)",
+   "oficial": "Industrias manufactureras",
+   "div": [
+    {
+     "cod": "10",
+     "nombre": "Alimentos elaborados",
+     "oficial": "Elaboración de productos alimenticios",
+     "prod": [
+      "Raspadura, panela y otros derivados de la caña",
+      "Café tostado o molido",
+      "Almojábano, tortillas y otros de maíz",
+      "Pan, galletas y repostería",
+      "Quesos y otros lácteos",
+      "Embutidos y otros cárnicos",
+      "Jugos, mermeladas y conservas de frutas",
+      "Salsas, condimentos y especias",
+      "Dulces, chocolate y confitería",
+      "Snacks",
+      "Miel",
+      "Arroz, harinas y otros procesados de granos"
+     ]
+    },
+    {
+     "cod": "11",
+     "nombre": "Bebidas",
+     "oficial": "Elaboración de bebidas",
+     "prod": [
+      "Cerveza",
+      "Ron, seco y otros destilados",
+      "Vinos y licores de fruta",
+      "Chicheme y bebidas tradicionales",
+      "Refrescos, agua y otras bebidas sin alcohol"
+     ]
+    },
+    {
+     "cod": "13",
+     "nombre": "Textiles",
+     "oficial": "Fabricación de productos textiles",
+     "prod": [
+      "Molas y tejidos indígenas",
+      "Tejidos artesanales",
+      "Hamacas, bolsos y textiles para el hogar"
+     ]
+    },
+    {
+     "cod": "14",
+     "nombre": "Ropa y vestimenta",
+     "oficial": "Fabricación de prendas de vestir",
+     "prod": [
+      "Ropa y diseño de moda",
+      "Polleras y vestimenta tradicional"
+     ]
+    },
+    {
+     "cod": "15",
+     "nombre": "Cuero y calzado",
+     "oficial": "Fabricación de productos de cuero y productos conexos",
+     "prod": [
+      "Calzado",
+      "Bolsos y artículos de cuero"
+     ]
+    },
+    {
+     "cod": "16",
+     "nombre": "Madera, paja y fibras (excepto muebles)",
+     "oficial": "Producción de madera y fabricación de productos de madera, corcho, paja y materiales trenzables (excepto muebles)",
+     "prod": [
+      "Sombreros y artículos de fibras o paja",
+      "Artesanía en madera"
+     ]
+    },
+    {
+     "cod": "17",
+     "nombre": "Papel y cartón",
+     "oficial": "Fabricación de papel y de productos de papel",
+     "prod": [
+      "Papel, cartón y empaques de papel"
+     ]
+    },
+    {
+     "cod": "18",
+     "nombre": "Impresos",
+     "oficial": "Impresión y reproducción de grabaciones",
+     "prod": [
+      "Impresos y artes gráficas"
+     ]
+    },
+    {
+     "cod": "20",
+     "nombre": "Cosméticos, jabones y limpieza",
+     "oficial": "Fabricación de sustancias y productos químicos",
+     "prod": [
+      "Cosméticos y cuidado personal",
+      "Jabones",
+      "Productos de limpieza"
+     ]
+    },
+    {
+     "cod": "21",
+     "nombre": "Productos naturales o medicinales",
+     "oficial": "Fabricación de productos farmacéuticos, sustancias químicas medicinales y productos botánicos",
+     "prod": [
+      "Productos naturales o medicinales"
+     ]
+    },
+    {
+     "cod": "22",
+     "nombre": "Plásticos y empaques",
+     "oficial": "Fabricación de productos de caucho y de plástico",
+     "prod": [
+      "Plásticos y empaques"
+     ]
+    },
+    {
+     "cod": "23",
+     "nombre": "Cerámica, barro y materiales de construcción",
+     "oficial": "Fabricación de otros productos minerales no metálicos",
+     "prod": [
+      "Cerámica y barro",
+      "Materiales de construcción"
+     ]
+    },
+    {
+     "cod": "25",
+     "nombre": "Productos de metal",
+     "oficial": "Fabricación de productos elaborados de metal, excepto maquinaria y equipo",
+     "prod": [
+      "Productos de metal"
+     ]
+    },
+    {
+     "cod": "31",
+     "nombre": "Muebles",
+     "oficial": "Fabricación de muebles",
+     "prod": [
+      "Muebles"
+     ]
+    },
+    {
+     "cod": "32",
+     "nombre": "Joyería, tagua y otras manufacturas",
+     "oficial": "Otras industrias manufactureras",
+     "prod": [
+      "Joyería y accesorios",
+      "Artesanía en tagua, semillas u otros materiales",
+      "Instrumentos musicales y juguetes"
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "J",
+   "nombre": "Edición, música y audiovisual",
+   "oficial": "Información y comunicaciones",
+   "div": [
+    {
+     "cod": "58",
+     "nombre": "Edición",
+     "oficial": "Actividades de edición",
+     "prod": [
+      "Libros y publicaciones"
+     ]
+    },
+    {
+     "cod": "59",
+     "nombre": "Música y audiovisual",
+     "oficial": "Producción de películas, videos y programas de televisión, grabación de sonido y edición de música",
+     "prod": [
+      "Música",
+      "Audiovisual"
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "R",
+   "nombre": "Artes visuales, artes escénicas y diseño",
+   "oficial": "Artes, entretenimiento y recreación",
+   "div": [
+    {
+     "cod": "90",
+     "nombre": "Artes visuales, escénicas y diseño",
+     "oficial": "Actividades creativas, artísticas y de entretenimiento",
+     "prod": [
+      "Pintura, escultura y artes visuales",
+      "Artes escénicas",
+      "Diseño"
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "X",
+   "nombre": "Otra actividad",
+   "oficial": "Otra actividad",
+   "div": []
+  }
+ ],
+ "personas": [
+  "Solo yo",
+  "2 a 5",
+  "6 a 10",
+  "11 a 50",
+  "Más de 50"
+ ],
+ "docs": [
+  "Aviso de operación",
+  "Registro Único de Contribuyente (RUC)",
+  "Registro sanitario (para alimentos y bebidas)",
+  "Marca registrada",
+  "Código de barras",
+  "Ninguno",
+  "No sé"
+ ],
+ "dirige": [
+  "Una mujer",
+  "Un hombre",
+  "Una mujer y un hombre juntos",
+  "Prefiero no responder"
+ ],
+ "canal_pa": [
+  "Ferias y eventos",
+  "En mi finca, taller o local",
+  "Tiendas, abarroterías o minisúper",
+  "Supermercados o cadenas",
+  "Mercados públicos",
+  "Redes sociales o WhatsApp",
+  "A intermediarios o distribuidores",
+  "A restaurantes, hoteles u otras empresas",
+  "Al Estado (compras públicas)",
+  "No vendo en Panamá"
+ ],
+ "mercado": [
+  "Solo en Panamá",
+  "En Panamá y fuera de Panamá",
+  "Solo fuera de Panamá"
+ ],
+ "intento": [
+  "Sí, he vendido antes",
+  "Lo estoy intentando",
+  "No, pero me interesa",
+  "No me interesa"
+ ],
+ "regiones": [
+  "Centroamérica",
+  "El Caribe",
+  "Estados Unidos o Canadá",
+  "Sudamérica",
+  "Europa",
+  "Asia"
+ ],
+ "canal_ext": [
+  "Importador o distribuidor",
+  "Venta en línea",
+  "Ferias internacionales",
+  "A través de otra empresa panameña",
+  "Turistas que lo compran aquí y lo llevan"
+ ],
+ "preg_origen": [
+  "Siempre",
+  "A veces",
+  "Nunca",
+  "No sé"
+ ],
+ "empaque": [
+  "Sí, destacado",
+  "Sí, solo como dato",
+  "No",
+  "No sé"
+ ],
+ "pais": [
+  "El Canal",
+  "Puertos, logística y conexiones aéreas",
+  "Banca y servicios",
+  "Zona Libre de Colón y comercio",
+  "Café de especialidad",
+  "Frutas y productos del campo",
+  "Naturaleza y biodiversidad",
+  "Playas e islas",
+  "Cultura, pueblos originarios y folclor (molas, pollera)",
+  "Gastronomía",
+  "Su gente y su hospitalidad",
+  "Estabilidad y uso del dólar"
+ ],
+ "pais_dim": [
+  "Exportaciones e inversión",
+  "Exportaciones e inversión",
+  "Exportaciones e inversión",
+  "Exportaciones e inversión",
+  "Exportaciones",
+  "Exportaciones",
+  "Turismo",
+  "Turismo",
+  "Cultura",
+  "Cultura",
+  "Gente",
+  "Gobierno"
+ ],
+ "efecto_q": "Cuando sus clientes en Panamá saben que su producto es panameño, ¿eso le ayuda a vender?",
+ "efecto": [
+  "Sí, me ayuda",
+  "No hace diferencia",
+  "Me resta ventas",
+  "No sé"
+ ],
+ "preguntan": [
+  "El precio",
+  "De dónde viene o dónde se hizo",
+  "Cómo se hace o si es artesanal",
+  "Ingredientes o materiales",
+  "Si tiene registro sanitario o permisos",
+  "La presentación o el empaque",
+  "El sabor, la calidad o el acabado",
+  "Si tiene alguna certificación o sello",
+  "Nada en particular"
+ ],
+ "valor": [
+  "Calidad",
+  "Sabor o frescura",
+  "Precio",
+  "Que es artesanal o hecho a mano",
+  "Tradición o identidad de la región",
+  "Que es de Panamá",
+  "Conocer a quien lo produce",
+  "Presentación o empaque",
+  "Higiene y registro sanitario",
+  "Natural o sin químicos",
+  "Cuidado del ambiente",
+  "Que es único o exclusivo",
+  "Atención o servicio"
+ ],
+ "conoce": [
+  "Sí, lo conozco",
+  "Lo he visto, pero no sé qué es",
+  "No lo conozco"
+ ],
+ "situacion": [
+  "Sí, tengo autorización",
+  "La tuve y ya no",
+  "La solicité y está en trámite",
+  "La solicité y no me la dieron, o desistí",
+  "Nunca la he solicitado",
+  "No sé"
+ ],
+ "le_sirvio": [
+  "Sí",
+  "En parte",
+  "No",
+  "No sé"
+ ],
+ "por_que_no": [
+  "No sabía que existía",
+  "No sé cómo solicitarla",
+  "No cumplo algún requisito (por ejemplo, registro sanitario)",
+  "El trámite es largo o complicado",
+  "No veo un beneficio para mi negocio",
+  "Mis clientes no lo piden",
+  "Cambió el diseño y no he renovado",
+  "Me venció y no la renové"
+ ],
+ "atr": [
+  "Que el origen panameño fue comprobado por el Ministerio",
+  "Que apoya a la producción y el empleo del país",
+  "Identidad y orgullo panameño",
+  "Calidad del producto",
+  "Que usa materias primas de Panamá",
+  "Respaldo del Estado al negocio",
+  "Que se puede verificar (código QR o lista pública de empresas)",
+  "Que destaca lo local: mi región y mi comunidad",
+  "Que da prestigio y buena reputación a mi producto"
+ ],
+ "atr_ic": [
+  "badge-check",
+  "briefcase",
+  "flag",
+  "award",
+  "sprout",
+  "landmark",
+  "qr-code",
+  "map-pin-house",
+  "star"
+ ],
+ "pilas": [
+  "Imprescindible",
+  "Importante",
+  "Menos importante"
+ ],
+ "confia": [
+  "Que el Ministerio visite y verifique a las empresas",
+  "Poder comprobarlo con un código QR en el producto",
+  "Una lista pública de empresas autorizadas",
+  "Que se lo quiten a quien no cumpla",
+  "Que el programa se mantenga en el tiempo, sin cambios de diseño",
+  "Que los compradores lo conozcan",
+  "No sé"
+ ],
+ "meta": [
+  "Vender más",
+  "Vender en otras provincias",
+  "Entrar a supermercados o cadenas",
+  "Exportar",
+  "Aumentar la producción",
+  "Formalizar el negocio",
+  "Mejorar su marca o empaque",
+  "Mantenerse como está"
+ ],
+ "benef_oper": [
+  "Un trámite de autorización simple y rápido",
+  "Acompañamiento para hacer la solicitud",
+  "Apoyo para obtener el registro sanitario u otros permisos",
+  "Asesoría en etiquetado y empaque",
+  "Ayuda para formalizar el negocio",
+  "Capacitación",
+  "Acceso a financiamiento o crédito"
+ ],
+ "benef_com": [
+  "Espacios en ferias y eventos",
+  "Contactos con supermercados y cadenas",
+  "Preferencia en contrataciones públicas",
+  "Aparecer en un directorio o vitrina digital del Ministerio",
+  "Apoyo para exportar",
+  "Que el sello haga más conocida mi marca"
+ ],
+ "interes": [
+  "Sí",
+  "Tal vez",
+  "No",
+  "No sé"
+ ],
+ "medio": [
+  "WhatsApp",
+  "Redes sociales",
+  "Correo electrónico",
+  "Radio o televisión local",
+  "En ferias y eventos",
+  "En la oficina regional del Ministerio",
+  "A través de mi cooperativa, asociación o gremio"
+ ],
+ "version": "v5"
+}
