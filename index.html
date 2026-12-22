@@ -339,7 +339,12 @@ function estado(){ const n = ls.get(KQ, []).length, on = navigator.onLine;
   $('#red').textContent = on ? 'En línea' : 'Sin conexión'; $('#red').classList.toggle('off', !on);
   $('#pend').textContent = n === 1 ? '1 respuesta por enviar' : n + ' respuestas por enviar'; $('#pend').classList.toggle('off', n > 0); }
 addEventListener('online', enviar); addEventListener('offline', estado); setInterval(enviar, 60000);
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator){
+  const teniaControl = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).then(r => r.update()).catch(() => {});
+  let recargado = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (teniaControl && !recargado){ recargado = true; location.reload(); } });
+}
 pintar(); enviar();
 }
 </script>
