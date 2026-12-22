@@ -282,7 +282,7 @@ document.addEventListener('input', e => { const t = e.target; if (t.dataset.t){ 
 document.addEventListener('change', e => { const t = e.target; if (t.dataset.s){ R[t.dataset.s] = t.value;
   if (t.dataset.s === 'provincia'){ delete R.distrito; delete R.corregimiento; } if (t.dataset.s === 'distrito') delete R.corregimiento;
   if (t.dataset.s === 'modo') delete R.apoyo; rerender(); } });
-function rerender(){ const y = window.scrollY, f = document.activeElement && document.activeElement.id; pintar(); window.scrollTo(0, y); if (f && document.getElementById(f)) { const el = document.getElementById(f); el.focus(); if (el.setSelectionRange && el.value) el.setSelectionRange(el.value.length, el.value.length); } }
+function rerender(){ const ae = document.activeElement, y = window.scrollY, f = ae && ae.tagName === 'INPUT' && ae.id; if (ae && ae.tagName === 'SELECT') ae.blur(); pintar(); window.scrollTo(0, y); if (f && document.getElementById(f)) { const el = document.getElementById(f); el.focus(); if (el.setSelectionRange && el.value) el.setSelectionRange(el.value.length, el.value.length); } }
 $('#atras').onclick = () => { if (paso){ paso--; pintar(); window.scrollTo(0, 0); } };
 $('#sigue').onclick = () => {
   const P = PASOS[paso];
