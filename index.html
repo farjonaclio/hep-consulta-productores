@@ -62,6 +62,7 @@ button.b:disabled{opacity:.45;cursor:not-allowed}
 .logo img{max-width:240px;width:70%;height:auto}
 .grupo{border:1px solid var(--linea);border-radius:12px;padding:12px;margin:12px 0}
 .grupo h3{margin:0 0 8px;font-size:16px;color:var(--teal)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ct{font-weight:700;font-size:14px;margin:4px 0 6px}.ct.up{color:#0f7a3c}.ct.dn{color:#B0004A}
 .atr{padding:10px 0;border-top:1px solid #EEF2F5}.atxt{margin-bottom:8px}.abtn{display:grid;grid-template-columns:1fr 1fr;gap:8px}.medio{display:inline-block;font-size:13px;background:#EEF2F5;color:var(--gris);border-radius:12px;padding:1px 8px;margin-left:4px}.fija{border:1.5px solid var(--linea);border-radius:10px;padding:11px 12px;background:#F4F6F8}
 .atr:first-of-type{border-top:0}
 .tb{font:inherit;font-size:15px;min-height:46px;border-radius:10px;border:1.5px solid var(--linea);background:#fff;cursor:pointer}
@@ -83,7 +84,7 @@ footer{font-size:13px;color:var(--gris);text-align:center;padding:10px 16px 90px
  .q{font-size:15px;margin:14px 0 6px}.hint,.fuente,.apoyo{font-size:13px}
  .opts{gap:6px}.opt{padding:8px 10px;min-height:44px;font-size:15px;gap:8px;border-radius:9px}
  .opt .k{width:18px;height:18px}.oi svg{width:19px;height:19px}
- .grupo{padding:10px;margin:10px 0}.grupo h3{font-size:14px}.atr{padding:8px 0}.atxt{font-size:15px;margin-bottom:6px}.tb{font-size:13px;min-height:42px}
+ .grupo{padding:10px;margin:10px 0}.cols{grid-template-columns:1fr;gap:8px}.grupo h3{font-size:14px}.atr{padding:8px 0}.atxt{font-size:15px;margin-bottom:6px}.tb{font-size:13px;min-height:42px}
  .nav{padding:8px 12px calc(8px + env(safe-area-inset-bottom))}button.b{padding:9px 16px;min-height:44px;font-size:15px}
  .err{font-size:14px}.logo img{max-width:180px}
  footer{font-size:11px;padding:6px 14px 96px}
@@ -214,13 +215,13 @@ const PASOS = [
    (R.situacion && !autorizado() && R.situacion !== S.situacion[2] ? varios('por_que_no', '¿Por qué no tiene hoy la autorización?', S.por_que_no, 2, '', true) : ''),
    v: () => [[R.conoce, 'Si conoce el sello', 'conoce'], [R.situacion, 'Si su negocio tiene autorización', 'situacion'], [!autorizado() || R.le_sirvio, 'Si le ha servido para vender', 'le_sirvio']]
      .concat(R.situacion && !autorizado() && R.situacion !== S.situacion[2] ? [[(R.por_que_no || []).length, 'Por qué no tiene hoy la autorización', 'por_que_no'], otra('por_que_no')] : [])},
- {t: 'Lo que debería garantizar', r: () => '<p class="sub">Siete grupos de tres. En cada grupo marque solo dos: la <b>más importante</b> para usted y la <b>menos importante</b>. La que no marque queda <b>en medio</b>. Si le cuesta decidir, elija igual.</p>' +
+ {t: 'Lo que debería garantizar', r: () => '<p class="sub">Siete grupos de tres. En cada grupo elija cuál es la <b>más importante</b> para usted y cuál la <b>menos importante</b>. Si le cuesta decidir, elija igual.</p>' +
    S.bws.map((g, i) => { const n = i + 1, mas = R['g' + n + '_mas'], men = R['g' + n + '_menos'];
-     return `<div class="grupo" data-grupo="grupo${i}"><h3>Grupo ${n} de 7</h3>` + g.map(a => {
-       const medio = mas && men && a !== mas && a !== men;
-       return `<div class="atr"><div class="atxt">${esc(S.atr[a - 1])}${medio ? ' <span class="medio">En medio</span>' : ''}</div><div class="abtn">` +
-         `<button type="button" class="tb up" data-g="${i}" data-l="mas" data-a="${a}" aria-pressed="${mas === a}">👍 Más importante</button>` +
-         `<button type="button" class="tb dn" data-g="${i}" data-l="menos" data-a="${a}" aria-pressed="${men === a}">👎 Menos importante</button></div></div>`; }).join('') + '</div>'; }).join('') +
+     const op = (a, l, sel) => `<button type="button" class="opt" data-g="${i}" data-l="${l}" data-a="${a}" aria-pressed="${sel === a}"><span class="k"></span><span>${esc(S.atr[a - 1])}</span></button>`;
+     return `<div class="grupo" data-grupo="grupo${i}"><h3>Grupo ${n} de 7</h3><div class="cols">` +
+       `<div><div class="ct up">👍 La más importante</div><div class="opts">${g.map(a => op(a, 'mas', mas)).join('')}</div></div>` +
+       `<div><div class="ct dn">👎 La menos importante</div>` + (mas ? `<div class="opts">${g.filter(a => a !== mas).map(a => op(a, 'menos', men)).join('')}</div>` : '<div class="hint">Primero elija la más importante.</div>') + '</div>' +
+       '</div></div>'; }).join('') +
    texto('garantia_otra', '¿Hay algo más que debería garantizar Hecho en Panamá?', 'Opcional.'),
    v: () => S.bws.map((g, i) => [R['g' + (i + 1) + '_mas'] && R['g' + (i + 1) + '_menos'], 'Grupo ' + (i + 1) + ': marque la más y la menos importante', 'grupo' + i])},
  {t: 'Confianza', r: () => ayuda('leer las opciones.') + varios('confianza', '¿Qué haría que usted y sus clientes confíen en el sello?', S.confia, 2, '', true),
